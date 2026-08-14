@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tioles</title>
+    <script>
+        document.write('<link rel="stylesheet" href="styles.css?v=' + Date.now() + '">');
+    </script>
+</head>
+<body>
+    <div class="diagram">
+        <div class="connector connector-top"></div>
+        <div class="connector connector-left"></div>
+        <div class="connector connector-right"></div>
+        <div class="connector connector-bottom"></div>
+
+        <button class="topic-button green-button" data-topic="definition" aria-pressed="true">Definicion</button>
+        <button class="topic-button pink-button" data-topic="nomenclature" aria-pressed="false">Nomenclatura</button>
+        <div class="center">Tioles</div>
+        <button class="topic-button red-button" data-topic="naming" aria-pressed="false">Como se nombra</button>
+        <button class="topic-button orange-button" data-topic="structure" aria-pressed="false">Estructura</button>
+
+        <div class="info-overlay" id="info-overlay">
+            <div class="info-card" id="info-card">
+                <button class="close-card" id="close-card" aria-label="Cerrar tarjeta">X</button>
+
+                <div class="structure-content" id="normal-content">
+                    <div class="structure-main-row">
+                        <div class="image-group">
+                            <div class="image-slot" id="card-image"></div>
+                        </div>
+
+                        <div class="structure-text-wrap">
+                            <h3 id="card-title"></h3>
+                            <p id="card-text"></p>
+                        </div>
+                    </div>
+
+                    <div class="structure-secondary" id="structure-secondary" style="display: none;">
+                        <div class="secondary-divider"></div>
+                        <div class="secondary-layout">
+                            <div class="secondary-image" id="secondary-image"></div>
+                            <div class="secondary-text-wrap">
+                                <h4>Etanotiol</h4>
+                                <p id="secondary-text">El etanotiol, CH₃–CH₂–SH, es un tiol de dos carbonos con un olor muy fuerte. Se usa como marcador para detectar fugas de gas porque se añade en pequeñas cantidades al gas natural y al gas LP.</p>
+                            </div>
+                        </div>
+
+                        <div class="secondary-divider"></div>
+                        <div class="secondary-layout secondary-layout-alt">
+                            <div class="secondary-image" id="secondary-image-2"></div>
+                            <div class="secondary-text-wrap">
+                                <h4>Metanotiol</h4>
+                                <p id="secondary-text-2">El metanotiol, CH₃–SH, es el tiol más pequeño y también es altamente volátil. Tiene un olor muy fuerte y penetrante, parecido al de compuestos sulfhídricos en descomposición. Su estructura es sencilla: un átomo de carbono unido a un grupo sulfhidrilo, por lo que se comporta como el tiol más básico dentro de la familia.</p>
+                            </div>
+                        </div>
+
+                        <div class="secondary-divider"></div>
+                        <div class="secondary-layout secondary-layout-alt">
+                            <div class="secondary-image" id="secondary-image-3"></div>
+                            <div class="secondary-text-wrap">
+                                <h4>Propan-1-tiol</h4>
+                                <p id="secondary-text-3">El propan-1-tiol, CH₃–CH₂–CH₂–SH, tiene tres carbonos en una cadena lineal y el grupo –SH en el extremo de la cadena. Su estructura es semejante a la de un propano con un hidrógeno reemplazado por un grupo sulfhidrilo, lo que le da propiedades de tiol: olor intenso, reactividad química y uso en procesos de identificación de compuestos orgánicos.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="examples-container" id="examples-container" style="display: none;">
+                    <h3 id="naming-title">Como se nombra</h3>
+
+                    <div class="example-pair">
+                        <div class="example-text" id="example1-text"></div>
+                        <div class="example-image" id="example1-image"></div>
+                    </div>
+
+                    <div class="example-pair">
+                        <div class="example-text" id="example2-text"></div>
+                        <div class="example-image" id="example2-image"></div>
+                    </div>
+
+                    <div class="example-pair">
+                        <div class="example-text" id="example3-text"></div>
+                        <div class="example-image example-placeholder" id="example3-image"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.write('<script src="script.js?v=' + Date.now() + '"></' + 'script>');
+    </script>
+</body>
+</html>
